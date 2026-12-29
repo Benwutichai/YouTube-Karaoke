@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Karaoke",
+  "version": "1.2.0",
+  "description": "ลดเสียงร้องบน YouTube ให้ร้องคาราโอเกะได้",
+  "web_accessible_resources": [
+    { "resources": ["worklet.js"], "matches": ["https://www.youtube.com/*"] }
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["dsp.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
